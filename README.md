@@ -121,6 +121,7 @@ Airborne LiDAR: **NCALM 2006 Marin Headlands** survey, distributed by **OpenTopo
 - **WinForms Chart Performance — Native Direct3D hDC Coupling vs GDI+** → https://gigasoft.com/why-proessentials/winforms-chart-performance
 - **Platform Coverage — one native engine across WPF, WinForms, C++ MFC, Delphi VCL, ActiveX** → https://gigasoft.com/why-proessentials/platform-coverage
 - Companion repos: 100M-point demo · real-time circular-buffer compute-shader demo · real-time 3D surface compute-shader demo (all under https://github.com/GigasoftInc)
+- [React LiDAR viewer](https://github.com/GigasoftInc/react-lidar-point-cloud-viewer-las-laz-proessentials), in the browser, with map and cross section
 
 
 ## What This Demonstrates
